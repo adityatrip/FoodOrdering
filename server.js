@@ -6,8 +6,8 @@ const port = 3000;
 
 const db = mySql.createConnection({
     host: 'localhost',
-    user: 'root',
-    password: 'root',
+    user: '',
+    password: '',
     database: 'Mysql@localhost:3306'
 });
 
